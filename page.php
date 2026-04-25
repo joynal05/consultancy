@@ -21,7 +21,7 @@ get_header();
 
         <section class="pb-5">
             <div class="container-xl">
-                <article class="soft-card p-4 p-lg-5" data-reveal>
+                <article class="ltc-soft-card p-4 p-lg-5" data-reveal>
                     <?php if (has_post_thumbnail()) : ?>
                         <div class="mb-4">
                             <?php the_post_thumbnail('large', array('class' => 'w-100 rounded-4')); ?>

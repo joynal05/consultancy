@@ -9,7 +9,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 ?>
-<footer class="footer py-5">
+<footer class="ltc-footer py-5">
     <div class="container-xl">
         <div class="row g-4">
             <div class="col-lg-4">
@@ -29,7 +29,7 @@ if (!defined('ABSPATH')) {
             </div>
             <div class="col-lg-4">
                 <h4 class="h6 text-uppercase"><?php esc_html_e('Connect', 'consultancy'); ?></h4>
-                <div class="social-links d-flex gap-2 mb-3">
+                <div class="ltc-social-links d-flex gap-2 mb-3">
                     <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
                     <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
                     <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>

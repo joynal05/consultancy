@@ -20,7 +20,7 @@ if (!defined('ABSPATH')) {
 <?php wp_body_open(); ?>
 <nav class="navbar navbar-expand-lg sticky-top py-3">
     <div class="container-xl">
-        <a class="navbar-brand brand-font fw-bold" href="<?php echo esc_url(home_url('/')); ?>">
+        <a class="navbar-brand ltc-brand-font fw-bold" href="<?php echo esc_url(home_url('/')); ?>">
             <?php bloginfo('name'); ?>
         </a>
         <button
@@ -47,7 +47,7 @@ if (!defined('ABSPATH')) {
             );
             ?>
             <div class="ms-lg-2 mt-3 mt-lg-0">
-                <a class="btn btn-brand px-4" href="<?php echo esc_url(consultancy_get_page_url('booking', '/booking/')); ?>">
+                <a class="btn ltc-btn-brand px-4" href="<?php echo esc_url(consultancy_get_page_url('booking', '/booking/')); ?>">
                     <?php esc_html_e('Book a Consultation', 'consultancy'); ?>
                 </a>
             </div>

@@ -21,19 +21,19 @@ jQuery(function ($) {
     $revealElements.addClass("visible");
   }
 
-  var $slots = $(".booking-slot");
-  var $selectedSlot = $("#selectedSlot");
+  var $slots = $(".ltc-booking-slot");
+  var $ltcSelectedSlot = $("#ltc-selectedSlot");
 
   $slots.on("click", function () {
     $slots.removeClass("active");
     $(this).addClass("active");
 
-    if ($selectedSlot.length) {
-      $selectedSlot.val($(this).data("slot"));
+    if ($ltcSelectedSlot.length) {
+      $ltcSelectedSlot.val($(this).data("slot"));
     }
   });
 
-  var $testimonialSlider = $(".testimonial-slider");
+  var $testimonialSlider = $(".ltc-testimonial-slider");
 
   if ($testimonialSlider.length && $.fn.owlCarousel) {
     $testimonialSlider.owlCarousel({

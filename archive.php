@@ -24,7 +24,7 @@ get_header();
             <?php if (have_posts()) : ?>
                 <?php while (have_posts()) : the_post(); ?>
                     <div class="col-lg-4" data-reveal>
-                        <article class="soft-card article-card h-100">
+                        <article class="ltc-soft-card ltc-article-card h-100">
                             <?php if (has_post_thumbnail()) : ?>
                                 <?php the_post_thumbnail('large', array('class' => 'w-100', 'style' => 'height:220px;object-fit:cover;')); ?>
                             <?php endif; ?>
@@ -38,7 +38,7 @@ get_header();
                 <?php endwhile; ?>
             <?php else : ?>
                 <div class="col-12" data-reveal>
-                    <div class="soft-card p-4">
+                    <div class="ltc-soft-card p-4">
                         <p class="mb-0"><?php esc_html_e('No content found in this archive.', 'consultancy'); ?></p>
                     </div>
                 </div>
