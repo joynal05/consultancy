@@ -40,7 +40,7 @@ $blog_url         = consultancy_get_blog_url();
     </div>
 </header>
 
-<section class="py-5">
+<section class="section-space">
     <div class="container-xl">
         <div class="row g-4 align-items-center">
             <div class="col-lg-6" data-reveal>
@@ -67,7 +67,7 @@ $blog_url         = consultancy_get_blog_url();
     </div>
 </section>
 
-<section class="py-5 bg-warm">
+<section class="section-space bg-warm">
     <div class="container-xl">
         <div class="d-flex justify-content-between align-items-end flex-wrap gap-3 mb-4">
             <h2 class="section-title mb-0"><?php esc_html_e('Core Services', 'consultancy'); ?></h2>
@@ -105,62 +105,206 @@ $blog_url         = consultancy_get_blog_url();
     </div>
 </section>
 
-<div class="tree-divider"></div>
-
-<section class="py-5">
+<section class="section-space offer-shell">
     <div class="container-xl">
-        <div class="row g-4 align-items-center">
-            <div class="col-lg-7" data-reveal>
-                <div class="d-flex justify-content-between align-items-end flex-wrap gap-3 mb-3">
-                    <h2 class="section-title mb-0"><?php esc_html_e('Client Testimonials', 'consultancy'); ?></h2>
-                    <a class="btn btn-outline-brand btn-sm" href="<?php echo esc_url($testimonials_url); ?>"><?php esc_html_e('View all', 'consultancy'); ?></a>
-                </div>
-                <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
-                    <div class="carousel-inner">
-                        <div class="carousel-item active">
-                            <div class="soft-card p-4">
-                                <p class="mb-2"><?php esc_html_e('The guidance was both academically robust and practically implementable. We felt confident in every decision that followed.', 'consultancy'); ?></p>
-                                <div class="stars">★★★★★</div>
-                                <p class="mb-0 mt-2"><strong><?php esc_html_e('A. Rahman', 'consultancy'); ?></strong>, <?php esc_html_e('Solicitor, United Kingdom', 'consultancy'); ?></p>
-                            </div>
-                        </div>
-                        <div class="carousel-item">
-                            <div class="soft-card p-4">
-                                <p class="mb-2"><?php esc_html_e('Exceptional clarity and professionalism. The estate planning consultation brought complete peace of mind to our family.', 'consultancy'); ?></p>
-                                <div class="stars">★★★★★</div>
-                                <p class="mb-0 mt-2"><strong><?php esc_html_e('S. Khan', 'consultancy'); ?></strong>, <?php esc_html_e('Healthcare Professional, Australia', 'consultancy'); ?></p>
-                            </div>
-                        </div>
-                    </div>
-                    <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
-                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                        <span class="visually-hidden"><?php esc_html_e('Previous', 'consultancy'); ?></span>
-                    </button>
-                    <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
-                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                        <span class="visually-hidden"><?php esc_html_e('Next', 'consultancy'); ?></span>
-                    </button>
-                </div>
+        <div class="row align-items-end g-4 mb-4">
+            <div class="col-lg-8" data-reveal>
+                <h2 class="section-title mb-3"><?php esc_html_e('What Do We Offer ?', 'consultancy'); ?></h2>
+                <p class="lead mb-0"><?php esc_html_e('Specialist Shariah consultancy designed for ethical growth, family confidence, and practical implementation across modern financial and institutional contexts.', 'consultancy'); ?></p>
             </div>
-            <div class="col-lg-5" data-reveal>
-                <h3 class="h4 mb-3"><?php esc_html_e('Featured Publication', 'consultancy'); ?></h3>
-                <article class="soft-card p-3">
-                    <img
-                        src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=900&q=80"
-                        class="book-cover w-100 mb-3"
-                        style="height: 260px"
-                        alt="Featured publication"
-                    />
-                    <h4 class="h5"><?php esc_html_e('Foundations of Contemporary Islamic Finance', 'consultancy'); ?></h4>
-                    <p class="mb-3"><?php esc_html_e('A practical and scholarly guide for advisors, institutions, and students of Islamic finance.', 'consultancy'); ?></p>
-                    <a href="<?php echo esc_url($books_url); ?>" class="btn btn-brand"><?php esc_html_e('View Publications', 'consultancy'); ?></a>
+            <div class="col-lg-4 text-lg-end" data-reveal>
+                <a href="<?php echo esc_url($services_url); ?>" class="btn btn-outline-brand"><?php esc_html_e('View All Services', 'consultancy'); ?></a>
+            </div>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-6 col-xl-4" data-reveal>
+                <article class="soft-card offer-card p-4 h-100">
+                    <div class="d-flex align-items-center justify-content-between mb-3">
+                        <span class="offer-number">01</span>
+                        <i class="bi bi-bank fs-4 text-secondary"></i>
+                    </div>
+                    <h3 class="h5"><?php esc_html_e('Islamic Finance', 'consultancy'); ?></h3>
+                    <p><?php esc_html_e('Delivering expert Shariah advisory in Islamic finance, ensuring compliance with Shariah principles, promoting ethical practices, and guiding clients towards sustainable and responsible growth.', 'consultancy'); ?></p>
+                    <a class="offer-link" href="<?php echo esc_url($services_url . '#finance'); ?>"><?php esc_html_e('Find out more', 'consultancy'); ?></a>
+                </article>
+            </div>
+            <div class="col-md-6 col-xl-4" data-reveal>
+                <article class="soft-card offer-card p-4 h-100">
+                    <div class="d-flex align-items-center justify-content-between mb-3">
+                        <span class="offer-number">02</span>
+                        <i class="bi bi-shield-check fs-4 text-secondary"></i>
+                    </div>
+                    <h3 class="h5"><?php esc_html_e('Islamic Estate Planning', 'consultancy'); ?></h3>
+                    <p><?php esc_html_e('Our Islamic estate planning service helps individuals and families ensure their assets are distributed in accordance with Islamic principles. We ensure that your wishes are respected and the heirs remain happy.', 'consultancy'); ?></p>
+                    <a class="offer-link" href="<?php echo esc_url($services_url . '#estate-planning'); ?>"><?php esc_html_e('Find Out More', 'consultancy'); ?></a>
+                </article>
+            </div>
+            <div class="col-md-6 col-xl-4" data-reveal>
+                <article class="soft-card offer-card p-4 h-100">
+                    <div class="d-flex align-items-center justify-content-between mb-3">
+                        <span class="offer-number">03</span>
+                        <i class="bi bi-cpu fs-4 text-secondary"></i>
+                    </div>
+                    <h3 class="h5"><?php esc_html_e('Islamic Fintech', 'consultancy'); ?></h3>
+                    <p><?php esc_html_e('Providing expert guidance on Islamic fintech rules and regulations, ensuring compliance with Shariah principles, and helping businesses navigate the evolving landscape of ethical financial technology solutions.', 'consultancy'); ?></p>
+                    <a class="offer-link" href="<?php echo esc_url($booking_url); ?>"><?php esc_html_e('Find out more', 'consultancy'); ?></a>
+                </article>
+            </div>
+            <div class="col-md-6 col-xl-4" data-reveal>
+                <article class="soft-card offer-card p-4 h-100">
+                    <div class="d-flex align-items-center justify-content-between mb-3">
+                        <span class="offer-number">04</span>
+                        <i class="bi bi-people fs-4 text-secondary"></i>
+                    </div>
+                    <h3 class="h5"><?php esc_html_e('Workshops & Seminars', 'consultancy'); ?></h3>
+                    <p><?php esc_html_e('Offering specialized workshops and seminars on Islamic Shariah consultancy, providing in-depth knowledge and practical insights to enhance understanding of Shariah principles in business and finance.', 'consultancy'); ?></p>
+                    <a class="offer-link" href="<?php echo esc_url($services_url . '#speaking'); ?>"><?php esc_html_e('Find Out More', 'consultancy'); ?></a>
+                </article>
+            </div>
+            <div class="col-md-6 col-xl-4" data-reveal>
+                <article class="soft-card offer-card p-4 h-100">
+                    <div class="d-flex align-items-center justify-content-between mb-3">
+                        <span class="offer-number">05</span>
+                        <i class="bi bi-mic fs-4 text-secondary"></i>
+                    </div>
+                    <h3 class="h5"><?php esc_html_e('Invite As A Speaker', 'consultancy'); ?></h3>
+                    <p><?php esc_html_e('Invite Shaykh Ibrahim at one of your events. His expertise showcase Islamic financial principles, ethical investment practices, and Shariah-compliant business models.', 'consultancy'); ?></p>
+                    <a class="offer-link" href="<?php echo esc_url($services_url . '#speaking'); ?>"><?php esc_html_e('Find Out More', 'consultancy'); ?></a>
                 </article>
             </div>
         </div>
     </div>
 </section>
 
-<section class="py-5 bg-warm">
+<section class="section-space bg-warm">
+    <div class="container-xl">
+        <div class="soft-card about-split overflow-hidden">
+            <div class="row g-0 align-items-stretch">
+                <div class="col-lg-6" data-reveal>
+                    <div class="about-copy h-100 d-flex flex-column justify-content-center">
+                        <h2 class="section-title"><?php esc_html_e('About Us', 'consultancy'); ?></h2>
+                        <p><?php esc_html_e('At Lotetree Shariah Consultancy, we specialise in providing expert guidance on Shariah principles and Islamic finance. Our firm is dedicated to helping businesses, financial institutions, and individuals navigate the complexities of Shariah-compliant practices.', 'consultancy'); ?></p>
+                        <p class="text-dark-emphasis mb-4"><?php esc_html_e('We combine scholarly rigor with practical delivery so clients can move from uncertainty to confident action.', 'consultancy'); ?></p>
+                        <div class="row g-4">
+                            <div class="col-sm-6">
+                                <div class="about-metric">
+                                    <strong><?php esc_html_e('Global', 'consultancy'); ?></strong>
+                                    <span><?php esc_html_e('Support for clients across the UK, Europe, Australia, and the United States.', 'consultancy'); ?></span>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="about-metric">
+                                    <strong><?php esc_html_e('Practical', 'consultancy'); ?></strong>
+                                    <span><?php esc_html_e('Guidance tailored for institutions, professionals, and families.', 'consultancy'); ?></span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-4">
+                            <a class="btn btn-brand" href="<?php echo esc_url(consultancy_get_page_url('about', '/about/')); ?>"><?php esc_html_e('View Our Gallery', 'consultancy'); ?></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-reveal>
+                    <div class="about-photo h-100"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="tree-divider"></div>
+
+<section class="section-space">
+    <div class="container-xl">
+        <div class="row g-4 align-items-end mb-4">
+            <div class="col-lg-8" data-reveal>
+                <h2 class="section-title mb-3"><?php esc_html_e('Client Testimonials', 'consultancy'); ?></h2>
+                <p class="lead mb-0"><?php esc_html_e('Feedback from professionals, institutions, and families who value clarity, scholarship, and dependable Shariah guidance.', 'consultancy'); ?></p>
+            </div>
+            <div class="col-lg-4 text-lg-end" data-reveal>
+                <a class="btn btn-outline-brand btn-sm" href="<?php echo esc_url($testimonials_url); ?>"><?php esc_html_e('View all', 'consultancy'); ?></a>
+            </div>
+        </div>
+        <div class="testimonial-wrap" data-reveal>
+            <div class="testimonial-slider owl-carousel owl-theme">
+                <article class="soft-card testimonial-card p-4 h-100">
+                    <div class="stars mb-3">★★★★★</div>
+                    <p class="mb-3"><?php esc_html_e('The guidance was both academically robust and practically implementable. We felt confident in every decision that followed.', 'consultancy'); ?></p>
+                    <p><strong><?php esc_html_e('A. Rahman', 'consultancy'); ?></strong><br><?php esc_html_e('Solicitor, United Kingdom', 'consultancy'); ?></p>
+                </article>
+                <article class="soft-card testimonial-card p-4 h-100">
+                    <div class="stars mb-3">★★★★★</div>
+                    <p class="mb-3"><?php esc_html_e('Exceptional clarity and professionalism. The estate planning consultation brought complete peace of mind to our family.', 'consultancy'); ?></p>
+                    <p><strong><?php esc_html_e('S. Khan', 'consultancy'); ?></strong><br><?php esc_html_e('Healthcare Professional, Australia', 'consultancy'); ?></p>
+                </article>
+                <article class="soft-card testimonial-card p-4 h-100">
+                    <div class="stars mb-3">★★★★★</div>
+                    <p class="mb-3"><?php esc_html_e('Our organisation needed practical Shariah guidance with commercial awareness. The advice was precise, balanced, and easy to implement.', 'consultancy'); ?></p>
+                    <p><strong><?php esc_html_e('F. Mansour', 'consultancy'); ?></strong><br><?php esc_html_e('Product Director, France', 'consultancy'); ?></p>
+                </article>
+                <article class="soft-card testimonial-card p-4 h-100">
+                    <div class="stars mb-3">★★★★★</div>
+                    <p class="mb-3"><?php esc_html_e('The workshop delivery was clear, engaging, and genuinely useful for our team. Participants left with practical understanding, not just theory.', 'consultancy'); ?></p>
+                    <p><strong><?php esc_html_e('N. Karim', 'consultancy'); ?></strong><br><?php esc_html_e('Community Director, Australia', 'consultancy'); ?></p>
+                </article>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-space bg-warm">
+    <div class="container-xl">
+        <div class="d-flex justify-content-between align-items-end flex-wrap gap-3 mb-4">
+            <h2 class="section-title mb-0"><?php esc_html_e('Publications', 'consultancy'); ?></h2>
+            <a href="<?php echo esc_url($books_url); ?>" class="btn btn-outline-brand"><?php esc_html_e('View All Books', 'consultancy'); ?></a>
+        </div>
+    </div>
+    <div class="container-xl">
+        <div class="soft-card p-4 mb-4 visible" data-reveal="">
+
+            <div class="row g-4 align-items-center">
+                <div class="col-md-4">
+                    <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" class="book-cover w-100" style="height: 310px" alt="Latest publication">
+                </div>
+                <div class="col-md-8">
+                    <p class="small text-uppercase text-secondary mb-2">Featured Latest Publication</p>
+                    <h2 class="h3">Islamic Wealth, Legacy, and Responsibility</h2>
+                    <p>Comprehensive guidance on preserving wealth ethically, structuring inheritance, and advancing social benefit through principled planning.</p>
+                    <a href="#" class="btn btn-brand">Purchase on Amazon</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-lg-4 visible" data-reveal="">
+                <article class="soft-card p-3 h-100">
+                    <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" class="book-cover w-100 mb-3" style="height: 250px" alt="Book cover">
+                    <h3 class="h5">Foundations of Contemporary Islamic Finance</h3>
+                    <p>Applied frameworks for practitioners and advisors.</p>
+                    <a href="#" class="btn btn-outline-brand">Purchase</a>
+                </article>
+            </div>
+            <div class="col-lg-4 visible" data-reveal="">
+                <article class="soft-card p-3 h-100">
+                    <img src="https://images.unsplash.com/photo-1491841550275-ad7854e35ca6?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" class="book-cover w-100 mb-3" style="height: 250px" alt="Book cover">
+                    <h3 class="h5">Practical Inheritance in Muslim Families</h3>
+                    <p>Readable and practical treatment of sensitive inheritance matters.</p>
+                    <a href="#" class="btn btn-outline-brand">Purchase</a>
+                </article>
+            </div>
+            <div class="col-lg-4 visible" data-reveal="">
+                <article class="soft-card p-3 h-100">
+                    <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" class="book-cover w-100 mb-3" style="height: 250px" alt="Book cover">
+                    <h3 class="h5">Fatwa and Modern Financial Instruments</h3>
+                    <p>Research-led reflections on emerging products and market practice.</p>
+                    <a href="#" class="btn btn-outline-brand">Purchase</a>
+                </article>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-space bg-warm">
     <div class="container-xl">
         <div class="d-flex justify-content-between align-items-end flex-wrap gap-3 mb-4">
             <h2 class="section-title mb-0"><?php esc_html_e('Latest Articles', 'consultancy'); ?></h2>
@@ -210,7 +354,7 @@ $blog_url         = consultancy_get_blog_url();
     </div>
 </section>
 
-<section class="py-5">
+<section class="section-space">
     <div class="container-xl">
         <div class="row g-4 align-items-center">
             <div class="col-lg-7" data-reveal>
@@ -232,7 +376,7 @@ $blog_url         = consultancy_get_blog_url();
     </div>
 </section>
 
-<section class="py-5 bg-warm">
+<section class="section-space bg-warm">
     <div class="container-xl text-center" data-reveal>
         <h2 class="mb-3"><?php esc_html_e('Begin Your Consultation Journey', 'consultancy'); ?></h2>
         <p class="mb-4"><?php esc_html_e('Schedule directly online with transparent pricing and instant confirmation.', 'consultancy'); ?></p>

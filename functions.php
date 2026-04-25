@@ -44,11 +44,25 @@ function consultancy_enqueue_assets() {
         '1.11.3'
     );
 
+    wp_enqueue_style(
+        'owl-carousel',
+        'https://cdn.jsdelivr.net/npm/owl.carousel@2.3.4/dist/assets/owl.carousel.min.css',
+        array(),
+        '2.3.4'
+    );
+
+    wp_enqueue_style(
+        'owl-carousel-theme',
+        'https://cdn.jsdelivr.net/npm/owl.carousel@2.3.4/dist/assets/owl.theme.default.min.css',
+        array('owl-carousel'),
+        '2.3.4'
+    );
+
     $main_css_path = get_template_directory() . '/assets/css/styles.css';
     wp_enqueue_style(
         'consultancy-main-style',
         get_template_directory_uri() . '/assets/css/styles.css',
-        array('bootstrap', 'bootstrap-icons', 'consultancy-google-fonts'),
+        array('bootstrap', 'bootstrap-icons', 'owl-carousel', 'owl-carousel-theme', 'consultancy-google-fonts'),
         file_exists($main_css_path) ? filemtime($main_css_path) : '1.0.0'
     );
 
@@ -67,11 +81,19 @@ function consultancy_enqueue_assets() {
         true
     );
 
+    wp_enqueue_script(
+        'owl-carousel',
+        'https://cdn.jsdelivr.net/npm/owl.carousel@2.3.4/dist/owl.carousel.min.js',
+        array('jquery'),
+        '2.3.4',
+        true
+    );
+
     $main_js_path = get_template_directory() . '/assets/js/main.js';
     wp_enqueue_script(
         'consultancy-main-js',
         get_template_directory_uri() . '/assets/js/main.js',
-        array('jquery'),
+        array('jquery', 'owl-carousel'),
         file_exists($main_js_path) ? filemtime($main_js_path) : '1.0.0',
         true
     );

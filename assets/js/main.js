@@ -32,4 +32,29 @@ jQuery(function ($) {
       $selectedSlot.val($(this).data("slot"));
     }
   });
+
+  var $testimonialSlider = $(".testimonial-slider");
+
+  if ($testimonialSlider.length && $.fn.owlCarousel) {
+    $testimonialSlider.owlCarousel({
+      loop: true,
+      margin: 24,
+      nav: false,
+      dots: true,
+      autoplay: true,
+      autoplayTimeout: 5000,
+      autoplayHoverPause: true,
+      responsive: {
+        0: {
+          items: 1,
+        },
+        768: {
+          items: 2,
+        },
+        1200: {
+          items: 3,
+        },
+      },
+    });
+  }
 });
