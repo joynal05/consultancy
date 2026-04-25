@@ -1,0 +1,20 @@
+/*
+Theme Name: Consultancy
+Theme URI: https://lotetreeconsultancy.com/
+Author: Lote Tree Consultancy Ltd
+Author URI: https://lotetreeconsultancy.com/
+Description: A custom WordPress theme for Lote Tree Consultancy Ltd.
+Version: 1.0.0
+Requires at least: 6.4
+Tested up to: 6.8
+Requires PHP: 7.4
+Text Domain: consultancy
+*/
+
+/* Theme bootstrap styles are loaded from assets/css/styles.css via functions.php. */
+
+.wp-block-image,
+.entry-content img {
+  max-width: 100%;
+  height: auto;
+}
