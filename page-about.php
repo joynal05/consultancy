@@ -13,7 +13,7 @@ get_header();
 ?>
 <header class="py-5">
     <div class="container-xl">
-        <h1 class="display-5"><?php esc_html_e('About Shaykh Ibrahim', 'consultancy'); ?></h1>
+        <h1 class="display-5" data-reveal><?php esc_html_e('About Shaykh Ibrahim', 'consultancy'); ?></h1>
         <p class="lead mb-0"><?php esc_html_e('Scholarly authority with practical advisory experience across international markets.', 'consultancy'); ?></p>
     </div>
 </header>
@@ -29,7 +29,7 @@ get_header();
                 />
             </div>
             <div class="col-lg-7" data-reveal>
-                <h2 class="ltc-section-title"><?php esc_html_e('Biography', 'consultancy'); ?></h2>
+                <h2 class="ltc-section-title" data-reveal><?php esc_html_e('Biography', 'consultancy'); ?></h2>
                 <p><?php esc_html_e('Shaykh Ibrahim leads Lote Tree Consultancy Ltd with a focus on rigorous Shariah analysis and real-world implementation across Islamic finance, estate planning, fintech advisory, and research.', 'consultancy'); ?></p>
                 <p><?php esc_html_e('He has served private clients, legal practitioners, family offices, and institutions in the United Kingdom, Australia, France, and the United States.', 'consultancy'); ?></p>
                 <a href="<?php echo esc_url(consultancy_get_page_url('booking', '/booking/')); ?>" class="btn ltc-btn-brand"><?php esc_html_e('Book a Consultation', 'consultancy'); ?></a>
@@ -42,7 +42,7 @@ get_header();
     <div class="container-xl">
         <div class="row g-4">
             <div class="col-lg-6" data-reveal>
-                <h2 class="ltc-section-title"><?php esc_html_e('Areas of Specialisation', 'consultancy'); ?></h2>
+                <h2 class="ltc-section-title" data-reveal><?php esc_html_e('Areas of Specialisation', 'consultancy'); ?></h2>
                 <div class="ltc-timeline-item mb-3"><strong><?php esc_html_e('Islamic Estate Planning:', 'consultancy'); ?></strong> <?php esc_html_e('Structuring legacy plans and wills in line with Shariah.', 'consultancy'); ?></div>
                 <div class="ltc-timeline-item mb-3"><strong><?php esc_html_e('Islamic Inheritance Consultation:', 'consultancy'); ?></strong> <?php esc_html_e('Clear guidance for sensitive family circumstances.', 'consultancy'); ?></div>
                 <div class="ltc-timeline-item mb-3"><strong><?php esc_html_e('Islamic Finance Advisory:', 'consultancy'); ?></strong> <?php esc_html_e('Product review, governance, and compliance analysis.', 'consultancy'); ?></div>

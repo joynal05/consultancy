@@ -16,7 +16,7 @@ get_header();
         <header class="py-5">
             <div class="container-xl">
                 <p class="text-uppercase text-secondary mb-2"><?php echo esc_html(get_the_date()); ?></p>
-                <h1 class="display-5 mb-0"><?php the_title(); ?></h1>
+                <h1 class="display-5 mb-0" data-reveal><?php the_title(); ?></h1>
             </div>
         </header>
 

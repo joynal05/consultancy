@@ -366,13 +366,15 @@ h6,
   background: var(--ltc-gold);
 }
 
-[data-reveal] {
+[data-reveal],
+.ltc-reveal-heading {
   opacity: 0;
   transform: translateY(24px);
   transition: opacity 0.7s ease, transform 0.7s ease;
 }
 
-[data-reveal].visible {
+[data-reveal].visible,
+.ltc-reveal-heading.visible {
   opacity: 1;
   transform: translateY(0);
 }

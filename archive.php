@@ -13,7 +13,7 @@ get_header();
 ?>
 <header class="py-5">
     <div class="container-xl">
-        <h1 class="display-5"><?php the_archive_title(); ?></h1>
+        <h1 class="display-5" data-reveal><?php the_archive_title(); ?></h1>
         <p class="lead mb-0"><?php the_archive_description(); ?></p>
     </div>
 </header>
@@ -30,7 +30,7 @@ get_header();
                             <?php endif; ?>
                             <div class="p-4">
                                 <p class="small text-uppercase text-secondary mb-1"><?php echo esc_html(get_the_date()); ?></p>
-                                <h2 class="h5"><a class="text-decoration-none link-dark" href="<?php the_permalink(); ?>"><?php the_title(); ?></a></h2>
+                                <h2 class="h5" data-reveal><a class="text-decoration-none link-dark" href="<?php the_permalink(); ?>"><?php the_title(); ?></a></h2>
                                 <p class="mb-0"><?php echo esc_html(wp_trim_words(get_the_excerpt() ? get_the_excerpt() : wp_strip_all_tags(get_the_content()), 18)); ?></p>
                             </div>
                         </article>

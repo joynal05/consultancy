@@ -13,7 +13,7 @@ get_header();
 ?>
 <header class="py-5">
     <div class="container-xl">
-        <h1 class="display-5"><?php esc_html_e('Blog & Articles', 'consultancy'); ?></h1>
+        <h1 class="display-5" data-reveal><?php esc_html_e('Blog & Articles', 'consultancy'); ?></h1>
         <p class="lead mb-0"><?php esc_html_e('Reflections and guidance across Islamic finance, estate planning, fatwa, and events.', 'consultancy'); ?></p>
     </div>
 </header>
@@ -35,7 +35,7 @@ get_header();
                                     echo esc_html(!empty($categories) ? $categories[0]->name : __('Uncategorized', 'consultancy'));
                                     ?>
                                 </p>
-                                <h2 class="h4"><a class="text-decoration-none link-dark" href="<?php the_permalink(); ?>"><?php the_title(); ?></a></h2>
+                                <h2 class="h4" data-reveal><a class="text-decoration-none link-dark" href="<?php the_permalink(); ?>"><?php the_title(); ?></a></h2>
                                 <p class="mb-2"><?php echo esc_html(get_the_author()); ?></p>
                                 <p><?php echo esc_html(wp_trim_words(get_the_excerpt() ? get_the_excerpt() : wp_strip_all_tags(get_the_content()), 32)); ?></p>
                                 <div class="d-flex gap-2 flex-wrap">
@@ -48,7 +48,7 @@ get_header();
                     <?php the_posts_pagination(); ?>
                 <?php else : ?>
                     <div class="ltc-soft-card p-4" data-reveal>
-                        <h2 class="h4"><?php esc_html_e('No posts found', 'consultancy'); ?></h2>
+                        <h2 class="h4" data-reveal><?php esc_html_e('No posts found', 'consultancy'); ?></h2>
                         <p class="mb-0"><?php esc_html_e('Create your first blog post in WordPress to populate this page.', 'consultancy'); ?></p>
                     </div>
                 <?php endif; ?>

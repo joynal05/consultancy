@@ -13,7 +13,7 @@ get_header();
 ?>
 <header class="py-5">
     <div class="container-xl">
-        <h1 class="display-5"><?php esc_html_e('Client Testimonials', 'consultancy'); ?></h1>
+        <h1 class="display-5" data-reveal><?php esc_html_e('Client Testimonials', 'consultancy'); ?></h1>
         <p class="lead mb-0"><?php esc_html_e('Trusted by professionals, institutions, and families across multiple countries.', 'consultancy'); ?></p>
     </div>
 </header>

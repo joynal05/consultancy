@@ -1,5 +1,11 @@
 jQuery(function ($) {
-  var $revealElements = $("[data-reveal]");
+  var $headingRevealElements = $("h1, h2").filter(function () {
+    return !$(this).is("[data-reveal]");
+  });
+
+  $headingRevealElements.addClass("ltc-reveal-heading");
+
+  var $revealElements = $("[data-reveal], .ltc-reveal-heading");
 
   if ("IntersectionObserver" in window) {
     var observer = new IntersectionObserver(

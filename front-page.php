@@ -27,7 +27,7 @@ $blog_url         = consultancy_get_blog_url();
         <div class="row">
             <div class="col-lg-7" data-reveal>
                 <p class="text-uppercase fw-semibold text-secondary"><?php esc_html_e('Islamic Finance Training & Advisory', 'consultancy'); ?></p>
-                <h1 class="display-4 fw-bold mb-3"><?php esc_html_e('Shariah Guidance Rooted in Scholarship and Practical Clarity', 'consultancy'); ?></h1>
+                <h1 class="display-4 fw-bold mb-3" data-reveal><?php esc_html_e('Shariah Guidance Rooted in Scholarship and Practical Clarity', 'consultancy'); ?></h1>
                 <p class="lead text-dark-emphasis mb-4">
                     <?php esc_html_e('Trusted consultancy across Islamic finance, estate planning, fintech, research, and public speaking, serving clients in the UK, Australia, France, and the United States.', 'consultancy'); ?>
                 </p>
@@ -44,7 +44,7 @@ $blog_url         = consultancy_get_blog_url();
     <div class="container-xl">
         <div class="row g-4 align-items-center">
             <div class="col-lg-6" data-reveal>
-                <h2 class="ltc-section-title"><?php esc_html_e('A Scholarly Mission with Contemporary Relevance', 'consultancy'); ?></h2>
+                <h2 class="ltc-section-title" data-reveal><?php esc_html_e('A Scholarly Mission with Contemporary Relevance', 'consultancy'); ?></h2>
                 <p>
                     <?php esc_html_e('Lote Tree Consultancy Ltd supports individuals, families, businesses, and institutions seeking dependable, rigorous, and practical Shariah guidance.', 'consultancy'); ?>
                 </p>
@@ -70,7 +70,7 @@ $blog_url         = consultancy_get_blog_url();
 <section class="ltc-section-space ltc-bg-warm">
     <div class="container-xl">
         <div class="d-flex justify-content-between align-items-end flex-wrap gap-3 mb-4">
-            <h2 class="ltc-section-title mb-0"><?php esc_html_e('Core Services', 'consultancy'); ?></h2>
+            <h2 class="ltc-section-title mb-0" data-reveal><?php esc_html_e('Core Services', 'consultancy'); ?></h2>
         </div>
         <div class="row g-4">
             <div class="col-md-6 col-xl-4" data-reveal>
@@ -108,7 +108,7 @@ $blog_url         = consultancy_get_blog_url();
     <div class="container-xl">
         <div class="row align-items-end g-4 mb-4">
             <div class="col-lg-8" data-reveal>
-                <h2 class="ltc-section-title mb-3"><?php esc_html_e('What Do We Offer ?', 'consultancy'); ?></h2>
+                <h2 class="ltc-section-title mb-3" data-reveal><?php esc_html_e('What Do We Offer ?', 'consultancy'); ?></h2>
                 <p class="lead mb-0"><?php esc_html_e('Specialist Shariah consultancy designed for ethical growth, family confidence, and practical implementation across modern financial and institutional contexts.', 'consultancy'); ?></p>
             </div>
             <div class="col-lg-4 text-lg-end" data-reveal>
@@ -181,7 +181,7 @@ $blog_url         = consultancy_get_blog_url();
             <div class="row g-0 align-items-stretch">
                 <div class="col-lg-6" data-reveal>
                     <div class="ltc-about-copy h-100 d-flex flex-column justify-content-center">
-                        <h2 class="ltc-section-title"><?php esc_html_e('About Us', 'consultancy'); ?></h2>
+                        <h2 class="ltc-section-title" data-reveal><?php esc_html_e('About Us', 'consultancy'); ?></h2>
                         <p><?php esc_html_e('At Lotetree Shariah Consultancy, we specialise in providing expert guidance on Shariah principles and Islamic finance. Our firm is dedicated to helping businesses, financial institutions, and individuals navigate the complexities of Shariah-compliant practices.', 'consultancy'); ?></p>
                         <p class="text-dark-emphasis mb-4"><?php esc_html_e('We combine scholarly rigor with practical delivery so clients can move from uncertainty to confident action.', 'consultancy'); ?></p>
                         <div class="row g-4">
@@ -217,7 +217,7 @@ $blog_url         = consultancy_get_blog_url();
     <div class="container-xl">
         <div class="row g-4 align-items-end mb-4">
             <div class="col-lg-8" data-reveal>
-                <h2 class="ltc-section-title mb-3"><?php esc_html_e('Client Testimonials', 'consultancy'); ?></h2>
+                <h2 class="ltc-section-title mb-3" data-reveal><?php esc_html_e('Client Testimonials', 'consultancy'); ?></h2>
                 <p class="lead mb-0"><?php esc_html_e('Feedback from professionals, institutions, and families who value clarity, scholarship, and dependable Shariah guidance.', 'consultancy'); ?></p>
             </div>
             <div class="col-lg-4 text-lg-end" data-reveal>
@@ -254,12 +254,12 @@ $blog_url         = consultancy_get_blog_url();
 <section class="ltc-section-space ltc-bg-warm">
     <div class="container-xl">
         <div class="d-flex justify-content-between align-items-end flex-wrap gap-3 mb-4">
-            <h2 class="ltc-section-title mb-0"><?php esc_html_e('Publications', 'consultancy'); ?></h2>
+            <h2 class="ltc-section-title mb-0" data-reveal><?php esc_html_e('Publications', 'consultancy'); ?></h2>
             <a href="<?php echo esc_url($books_url); ?>" class="btn ltc-btn-outline-brand"><?php esc_html_e('View All Books', 'consultancy'); ?></a>
         </div>
     </div>
     <div class="container-xl">
-        <div class="ltc-soft-card p-4 mb-4 visible" data-reveal="">
+        <div class="ltc-soft-card p-4 mb-4" data-reveal>
 
             <div class="row g-4 align-items-center">
                 <div class="col-md-4">
@@ -267,7 +267,7 @@ $blog_url         = consultancy_get_blog_url();
                 </div>
                 <div class="col-md-8">
                     <p class="small text-uppercase text-secondary mb-2">Featured Latest Publication</p>
-                    <h2 class="h3">Islamic Wealth, Legacy, and Responsibility</h2>
+                    <h2 class="h3" data-reveal>Islamic Wealth, Legacy, and Responsibility</h2>
                     <p>Comprehensive guidance on preserving wealth ethically, structuring inheritance, and advancing social benefit through principled planning.</p>
                     <a href="#" class="btn ltc-btn-brand">Purchase on Amazon</a>
                 </div>
@@ -275,7 +275,7 @@ $blog_url         = consultancy_get_blog_url();
         </div>
 
         <div class="row g-4">
-            <div class="col-lg-4 visible" data-reveal="">
+            <div class="col-lg-4" data-reveal>
                 <article class="ltc-soft-card p-3 h-100">
                     <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" class="ltc-book-cover w-100 mb-3" style="height: 250px" alt="Book cover">
                     <h3 class="h5">Foundations of Contemporary Islamic Finance</h3>
@@ -283,7 +283,7 @@ $blog_url         = consultancy_get_blog_url();
                     <a href="#" class="btn ltc-btn-outline-brand">Purchase</a>
                 </article>
             </div>
-            <div class="col-lg-4 visible" data-reveal="">
+            <div class="col-lg-4" data-reveal>
                 <article class="ltc-soft-card p-3 h-100">
                     <img src="https://images.unsplash.com/photo-1491841550275-ad7854e35ca6?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" class="ltc-book-cover w-100 mb-3" style="height: 250px" alt="Book cover">
                     <h3 class="h5">Practical Inheritance in Muslim Families</h3>
@@ -291,7 +291,7 @@ $blog_url         = consultancy_get_blog_url();
                     <a href="#" class="btn ltc-btn-outline-brand">Purchase</a>
                 </article>
             </div>
-            <div class="col-lg-4 visible" data-reveal="">
+            <div class="col-lg-4" data-reveal>
                 <article class="ltc-soft-card p-3 h-100">
                     <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" class="ltc-book-cover w-100 mb-3" style="height: 250px" alt="Book cover">
                     <h3 class="h5">Fatwa and Modern Financial Instruments</h3>
@@ -306,7 +306,7 @@ $blog_url         = consultancy_get_blog_url();
 <section class="ltc-section-space ltc-bg-warm">
     <div class="container-xl">
         <div class="d-flex justify-content-between align-items-end flex-wrap gap-3 mb-4">
-            <h2 class="ltc-section-title mb-0"><?php esc_html_e('Latest Articles', 'consultancy'); ?></h2>
+            <h2 class="ltc-section-title mb-0" data-reveal><?php esc_html_e('Latest Articles', 'consultancy'); ?></h2>
             <a href="<?php echo esc_url($blog_url); ?>" class="btn ltc-btn-outline-brand"><?php esc_html_e('Read More', 'consultancy'); ?></a>
         </div>
         <div class="row g-4">
@@ -357,7 +357,7 @@ $blog_url         = consultancy_get_blog_url();
     <div class="container-xl">
         <div class="row g-4 align-items-center">
             <div class="col-lg-7" data-reveal>
-                <h2 class="ltc-section-title"><?php esc_html_e('Follow Lote Tree Consultancy', 'consultancy'); ?></h2>
+                <h2 class="ltc-section-title" data-reveal><?php esc_html_e('Follow Lote Tree Consultancy', 'consultancy'); ?></h2>
                 <p class="mb-4"><?php esc_html_e('Stay connected for upcoming seminars, weekly reflections, and practical guidance in Islamic finance and estate planning.', 'consultancy'); ?></p>
                 <div class="d-flex gap-3 fs-4">
                     <a href="#" class="link-dark" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
@@ -377,7 +377,7 @@ $blog_url         = consultancy_get_blog_url();
 
 <section class="ltc-section-space ltc-bg-warm">
     <div class="container-xl text-center" data-reveal>
-        <h2 class="mb-3"><?php esc_html_e('Begin Your Consultation Journey', 'consultancy'); ?></h2>
+        <h2 class="mb-3" data-reveal><?php esc_html_e('Begin Your Consultation Journey', 'consultancy'); ?></h2>
         <p class="mb-4"><?php esc_html_e('Schedule directly online with transparent pricing and instant confirmation.', 'consultancy'); ?></p>
         <a href="<?php echo esc_url($booking_url); ?>" class="btn ltc-btn-brand btn-lg px-5"><?php esc_html_e('Book Now', 'consultancy'); ?></a>
     </div>

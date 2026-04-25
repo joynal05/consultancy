@@ -13,7 +13,7 @@ get_header();
 ?>
 <header class="py-5">
     <div class="container-xl">
-        <h1 class="display-5"><?php esc_html_e('Books & Publications', 'consultancy'); ?></h1>
+        <h1 class="display-5" data-reveal><?php esc_html_e('Books & Publications', 'consultancy'); ?></h1>
         <p class="lead mb-0"><?php esc_html_e('Showcase of authored works with direct purchase links.', 'consultancy'); ?></p>
     </div>
 </header>
@@ -27,7 +27,7 @@ get_header();
                 </div>
                 <div class="col-md-8">
                     <p class="small text-uppercase text-secondary mb-2"><?php esc_html_e('Featured Latest Publication', 'consultancy'); ?></p>
-                    <h2 class="h3"><?php esc_html_e('Islamic Wealth, Legacy, and Responsibility', 'consultancy'); ?></h2>
+                    <h2 class="h3" data-reveal><?php esc_html_e('Islamic Wealth, Legacy, and Responsibility', 'consultancy'); ?></h2>
                     <p><?php esc_html_e('Comprehensive guidance on preserving wealth ethically, structuring inheritance, and advancing social benefit through principled planning.', 'consultancy'); ?></p>
                     <a href="#" class="btn ltc-btn-brand"><?php esc_html_e('Purchase on Amazon', 'consultancy'); ?></a>
                 </div>

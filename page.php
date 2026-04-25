@@ -15,7 +15,7 @@ get_header();
     <?php while (have_posts()) : the_post(); ?>
         <header class="py-5">
             <div class="container-xl">
-                <h1 class="display-5 mb-0"><?php the_title(); ?></h1>
+                <h1 class="display-5 mb-0" data-reveal><?php the_title(); ?></h1>
             </div>
         </header>
 
