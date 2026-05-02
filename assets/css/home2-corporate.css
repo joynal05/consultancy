@@ -1,0 +1,309 @@
+/* Corporate Styles for Home 2 */
+:root {
+    --corp-primary: #8B7535; /* Olive gold */
+    --corp-primary-dark: #5a4d22; /* Deep gold / dark olive */
+    --corp-bg-light: #F7F5F0; /* Soft cream */
+    --corp-bg-white: #FCFBF9; /* Warm white */
+    --corp-text: #2C2C2C; /* Deep warm charcoal */
+    --corp-text-light: #524d43; 
+    --corp-border: #E5E0D8;
+    
+    --corp-font-heading: 'Playfair Display', serif;
+    --corp-font-body: 'Crimson Pro', serif;
+}
+
+.corp-page-wrapper {
+    background-color: var(--corp-bg-white);
+    color: var(--corp-text);
+    font-family: var(--corp-font-body);
+    font-size: 1.15rem;
+    line-height: 1.7;
+}
+
+.corp-page-wrapper h1, 
+.corp-page-wrapper h2, 
+.corp-page-wrapper h3, 
+.corp-page-wrapper h4, 
+.corp-page-wrapper h5, 
+.corp-page-wrapper h6 {
+    font-family: var(--corp-font-heading);
+    color: var(--corp-primary-dark);
+    font-weight: 600;
+}
+
+.corp-page-wrapper .text-secondary {
+    color: var(--corp-primary) !important;
+}
+
+.corp-page-wrapper .text-dark-emphasis {
+    color: var(--corp-text-light) !important;
+}
+
+.corp-page-wrapper .lead {
+    font-size: 1.3rem;
+    color: var(--corp-text-light);
+}
+
+.corp-page-wrapper a {
+    color: var(--corp-primary);
+    transition: color 0.3s ease;
+}
+
+.corp-page-wrapper a:hover {
+    color: var(--corp-primary-dark);
+}
+
+/* Button overrides */
+.corp-btn-brand {
+    background-color: var(--corp-primary);
+    color: #fff !important;
+    border: 1px solid var(--corp-primary);
+    border-radius: 0;
+    padding: 14px 32px;
+    font-family: var(--corp-font-heading);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+}
+
+.corp-btn-brand:hover {
+    background-color: var(--corp-primary-dark);
+    border-color: var(--corp-primary-dark);
+}
+
+.corp-btn-outline-brand {
+    background-color: transparent;
+    color: var(--corp-primary) !important;
+    border: 1px solid var(--corp-primary);
+    border-radius: 0;
+    padding: 14px 32px;
+    font-family: var(--corp-font-heading);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+}
+
+.corp-btn-outline-brand:hover {
+    background-color: var(--corp-primary);
+    color: #fff !important;
+}
+
+/* Section Spacing */
+.corp-section-space {
+    padding: 100px 0;
+}
+
+.corp-section-title {
+    margin-bottom: 35px;
+    position: relative;
+    padding-bottom: 20px;
+    font-size: 2.5rem;
+}
+
+.corp-section-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 80px;
+    height: 2px;
+    background-color: var(--corp-primary);
+}
+
+.text-center .corp-section-title::after {
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.corp-bg-warm {
+    background-color: var(--corp-bg-light);
+}
+
+/* Hero Section */
+.corp-hero {
+    position: relative;
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    background-color: var(--corp-bg-light);
+    overflow: hidden;
+}
+
+.corp-hero-img {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 45%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.corp-hero-content {
+    position: relative;
+    z-index: 2;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+@media (max-width: 991px) {
+    .corp-hero-img {
+        width: 100%;
+        opacity: 0.1;
+    }
+    .corp-hero-content {
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+}
+
+/* Quote Box */
+.corp-quote-box {
+    border-left: 4px solid var(--corp-primary);
+    padding: 25px 35px;
+    background: var(--corp-bg-light);
+    font-style: italic;
+    font-size: 1.3rem;
+    color: var(--corp-primary-dark);
+    font-family: var(--corp-font-heading);
+}
+
+/* Soft Cards */
+.corp-soft-card {
+    background: var(--corp-bg-white);
+    border: 1px solid var(--corp-border);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    border-radius: 0; /* Corporate sharp edges */
+}
+
+.corp-bg-warm .corp-soft-card {
+    background: var(--corp-bg-white);
+}
+
+.corp-soft-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.06);
+}
+
+.corp-soft-card.corp-article-card {
+    overflow: hidden;
+}
+
+/* Icon Badge */
+.corp-icon-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 70px;
+    height: 70px;
+    background-color: var(--corp-bg-light);
+    color: var(--corp-primary);
+    border-radius: 0; /* Sharp for corporate */
+    font-size: 1.8rem;
+    border: 1px solid var(--corp-border);
+}
+
+/* Offer Cards */
+.corp-offer-number {
+    font-family: var(--corp-font-heading);
+    font-size: 2.2rem;
+    color: var(--corp-primary);
+    opacity: 0.4;
+    font-weight: 700;
+}
+
+.corp-offer-link {
+    color: var(--corp-primary);
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 20px;
+    display: inline-block;
+    border-bottom: 1px solid transparent;
+    padding-bottom: 2px;
+}
+
+.corp-offer-link:hover {
+    color: var(--corp-primary-dark);
+    border-color: var(--corp-primary-dark);
+}
+
+/* About Split */
+.corp-about-split {
+    border: 1px solid var(--corp-border);
+    box-shadow: 0 15px 45px rgba(0,0,0,0.04);
+}
+
+.corp-about-copy {
+    padding: 80px;
+}
+
+.corp-about-photo {
+    background-image: url('https://images.unsplash.com/photo-1577412647305-991150c7d163?auto=format&fit=crop&w=1000&q=80');
+    background-size: cover;
+    background-position: center;
+    min-height: 500px;
+}
+
+@media (max-width: 991px) {
+    .corp-about-copy {
+        padding: 40px;
+    }
+}
+
+.corp-about-metric strong {
+    display: block;
+    font-family: var(--corp-font-heading);
+    font-size: 1.6rem;
+    color: var(--corp-primary);
+    margin-bottom: 8px;
+}
+
+/* Tree Divider */
+.corp-tree-divider {
+    height: 40px;
+    background-image: radial-gradient(circle, var(--corp-primary) 2px, transparent 2px);
+    background-size: 20px 20px;
+    opacity: 0.2;
+    margin: 40px 0;
+}
+
+/* Testimonials */
+.corp-stars {
+    color: var(--corp-primary);
+    letter-spacing: 3px;
+    font-size: 1.2rem;
+}
+
+.corp-testimonial-card p:last-child {
+    font-size: 1rem;
+    margin-bottom: 0;
+}
+
+.corp-testimonial-card p strong {
+    font-family: var(--corp-font-heading);
+    font-size: 1.2rem;
+    color: var(--corp-primary-dark);
+}
+
+/* Book cover */
+.corp-book-cover {
+    border: 1px solid var(--corp-border);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+/* Reveal Animations */
+[data-corp-reveal] {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.9s cubic-bezier(0.2, 0.8, 0.2, 1), transform 0.9s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+[data-corp-reveal].visible {
+    opacity: 1;
+    transform: translateY(0);
+}

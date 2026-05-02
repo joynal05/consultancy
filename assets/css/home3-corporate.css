@@ -1,0 +1,222 @@
+/* Corporate Styles for Home 3 */
+:root {
+    --corp3-primary: #8B7535; /* Olive gold */
+    --corp3-primary-dark: #2a2514; /* Very dark olive/gold for contrast */
+    --corp3-bg-light: #F7F5F0; /* Soft cream */
+    --corp3-bg-white: #FCFBF9; /* Warm white */
+    --corp3-text: #2C2C2C; /* Deep warm charcoal */
+    --corp3-text-light: #605a4d; 
+    --corp3-border: #E0DCD3;
+    
+    --corp3-font-heading: 'Playfair Display', serif;
+    --corp3-font-body: 'Crimson Pro', serif;
+}
+
+.corp3-page-wrapper {
+    background-color: var(--corp3-bg-white);
+    color: var(--corp3-text);
+    font-family: var(--corp3-font-body);
+    font-size: 1.15rem;
+    line-height: 1.8;
+}
+
+.corp3-page-wrapper h1, 
+.corp3-page-wrapper h2, 
+.corp3-page-wrapper h3, 
+.corp3-page-wrapper h4, 
+.corp3-page-wrapper h5, 
+.corp3-page-wrapper h6 {
+    font-family: var(--corp3-font-heading);
+    color: var(--corp3-primary-dark);
+    font-weight: 500;
+}
+
+/* Button */
+.corp3-btn-brand {
+    background-color: var(--corp3-primary-dark);
+    color: var(--corp3-bg-white) !important;
+    border: none;
+    padding: 16px 36px;
+    font-family: var(--corp3-font-heading);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.9rem;
+    transition: all 0.4s ease;
+    border-radius: 0;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.corp3-btn-brand:hover {
+    background-color: var(--corp3-primary);
+}
+
+.corp3-btn-outline {
+    background-color: transparent;
+    color: var(--corp3-primary-dark) !important;
+    border: 1px solid var(--corp3-primary-dark);
+    padding: 16px 36px;
+    font-family: var(--corp3-font-heading);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.9rem;
+    transition: all 0.4s ease;
+    border-radius: 0;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.corp3-btn-outline:hover {
+    background-color: var(--corp3-primary-dark);
+    color: var(--corp3-bg-white) !important;
+}
+
+/* Hero - Dark & Centered */
+.corp3-hero {
+    position: relative;
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-color: var(--corp3-primary-dark);
+    color: var(--corp3-bg-light);
+    overflow: hidden;
+}
+
+.corp3-hero::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-image: url('https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+    opacity: 0.15;
+    z-index: 0;
+}
+
+.corp3-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 900px;
+    padding: 0 20px;
+}
+
+.corp3-hero h1 {
+    color: var(--corp3-bg-white);
+    font-size: 4.5rem;
+    line-height: 1.1;
+    margin-bottom: 24px;
+}
+
+@media (max-width: 768px) {
+    .corp3-hero h1 {
+        font-size: 3rem;
+    }
+}
+
+.corp3-hero p.lead {
+    color: var(--corp3-bg-light);
+    opacity: 0.9;
+    font-size: 1.4rem;
+    margin-bottom: 40px;
+}
+
+/* Sections */
+.corp3-section-space {
+    padding: 120px 0;
+}
+
+@media (max-width: 768px) {
+    .corp3-section-space {
+        padding: 80px 0;
+    }
+}
+
+.corp3-bg-warm {
+    background-color: var(--corp3-bg-light);
+}
+
+.corp3-section-title {
+    font-size: 2.8rem;
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+.corp3-section-title.text-start {
+    text-align: left;
+}
+
+.corp3-section-title span {
+    display: block;
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: var(--corp3-primary);
+    font-family: var(--corp3-font-body);
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+/* Minimalist Cards */
+.corp3-min-card {
+    background: transparent;
+    border: none;
+    border-top: 1px solid var(--corp3-border);
+    padding: 40px 0;
+    transition: all 0.4s ease;
+}
+
+.corp3-min-card:hover {
+    border-top-color: var(--corp3-primary);
+    transform: translateY(-5px);
+}
+
+.corp3-min-card .icon-wrap {
+    font-size: 2.5rem;
+    color: var(--corp3-primary);
+    margin-bottom: 25px;
+}
+
+.corp3-min-card p {
+    color: var(--corp3-text-light);
+    margin-bottom: 25px;
+}
+
+/* Layout alternating text/image */
+.corp3-split-row {
+    align-items: center;
+}
+
+.corp3-split-img {
+    box-shadow: -20px 20px 0 var(--corp3-bg-light);
+    width: 100%;
+    object-fit: cover;
+}
+
+/* Testimonial specific */
+.corp3-testimonial {
+    text-align: center;
+    padding: 50px 40px;
+    background: var(--corp3-bg-white);
+    border: 1px solid var(--corp3-border);
+}
+
+.corp3-testimonial blockquote {
+    font-size: 1.3rem;
+    font-style: italic;
+    color: var(--corp3-primary-dark);
+    line-height: 1.6;
+}
+
+/* Reveal */
+[data-corp3-reveal] {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 1s cubic-bezier(0.16, 1, 0.3, 1), transform 1s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+[data-corp3-reveal].visible {
+    opacity: 1;
+    transform: translateY(0);
+}
